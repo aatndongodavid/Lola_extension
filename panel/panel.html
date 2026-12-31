@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lola</title>
+<link rel="stylesheet" href="panel.css">
+<script type="module" src="panel.js"></script>
+</head>
+<body inert>
+<header>
+  <div class="marque"><img src="../icons/icone.svg" alt="" width="32" height="32"><strong>Lola</strong>
+    <button id="plein" class="lien">Ouvrir en grand</button></div>
+  <div class="projet"><label for="projet">Projet</label><select id="projet"></select><button id="nouveau">Nouveau</button></div>
+  <nav role="tablist" aria-label="Vues">
+    <button role="tab" id="t-page" aria-controls="v-page">Cette page</button>
+    <button role="tab" id="t-biblio" aria-controls="v-biblio">Bibliothèque</button>
+    <button role="tab" id="t-outils" aria-controls="v-outils">Outils</button>
+  </nav>
+</header>
+<main>
+  <section id="v-page" role="tabpanel" aria-labelledby="t-page">
+    <div class="barre"><p id="ou"></p><button id="analyser">Analyser</button></div>
+    <p id="etat" role="status"></p>
+    <div id="videos"></div>
+    <div id="tableaux"></div>
+    <div class="depot" id="depot"><label for="pdf">Ouvrir un PDF de l’ordinateur</label><input id="pdf" type="file" accept="application/pdf,.pdf"></div>
+    <label class="case"><input type="checkbox" id="pastille"> Proposer le téléchargement sur la page dès qu’une vidéo démarre</label>
+    <label class="case"><input type="checkbox" id="temoin"> Garder une copie témoin de la page avec chaque tableau</label>
+  </section>
+  <section id="v-biblio" role="tabpanel" aria-labelledby="t-biblio">
+    <input id="cherche" type="search" placeholder="Chercher un titre, un auteur, une valeur" aria-label="Chercher dans la bibliothèque">
+    <label class="case"><input type="checkbox" id="partout"> Chercher dans tous les projets</label>
+    <select id="filtre" aria-label="Filtrer"><option value="">Tout afficher</option><option value="tableau">Tableaux</option><option value="passage">Passages</option><option value="lecture">Fiches de lecture</option><option value="page">Pages hors ligne</option><option value="video">Vidéos</option><option value="modele">Modèles vidéo</option><option value="revoir">À revoir</option><option value="nonrelu">Pas encore relu</option></select>
+    <div class="actions" id="act-projet"><button id="zip">Exporter le projet</button><button id="ouvrir-lola">Ouvrir un fichier .lola</button><input id="fichier-lola" type="file" accept=".lola,.json,.zip" hidden><button id="renommer">Renommer</button><button id="suppr-projet" class="danger">Supprimer</button></div>
+    <div id="consignes" class="carte" hidden><h3>Consignes</h3><p></p></div>
+    <div id="liste"></div>
+    <details class="sauve"><summary>Sauvegarde</summary><p>Désinstaller l’extension efface la bibliothèque. Garde une copie de temps en temps.</p>
+      <div class="actions"><button id="sauver">Tout sauvegarder</button><button id="restaurer">Restaurer</button><input id="fichier-sauve" type="file" accept=".json" hidden></div></details>
+  </section>
+  <section id="v-outils" role="tabpanel" aria-labelledby="t-outils" hidden></section>
+</main>
+<div id="avis" role="status" aria-live="polite"></div>
+<dialog id="dlg"><form method="dialog"><h2 id="dlg-t"></h2><p id="dlg-p"></p><input id="dlg-i" aria-labelledby="dlg-t" maxlength="120"><div class="actions"><button value="ok" class="fort" id="dlg-ok">Valider</button><button value="non" formnovalidate>Annuler</button></div></form></dialog>
+</body>
+</html>

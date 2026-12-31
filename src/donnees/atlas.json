@@ -1,0 +1,24 @@
+{
+  "version": "2026-12-30",
+  "sources": [
+    { "nom": "Institut national de la statistique du Cameroun", "url": "https://ins-cameroun.cm/", "zone": "Cameroun", "themes": ["population", "économie", "enquêtes"], "description": "Annuaires, comptes nationaux et enquêtes auprès des ménages." },
+    { "nom": "Ministère de la Santé publique du Cameroun", "url": "https://www.minsante.cm/", "zone": "Cameroun", "themes": ["santé"], "description": "Rapports et bulletins sanitaires." },
+    { "nom": "ANSD", "url": "https://www.ansd.sn/", "zone": "Sénégal", "themes": ["population", "économie", "enquêtes"], "description": "Agence nationale de la statistique et de la démographie." },
+    { "nom": "National Bureau of Statistics", "url": "https://www.nigerianstat.gov.ng/", "zone": "Nigeria", "themes": ["économie", "prix", "emploi"], "description": "Statistiques officielles du Nigeria, en anglais." },
+    { "nom": "Kenya National Bureau of Statistics", "url": "https://www.knbs.or.ke/", "zone": "Kenya", "themes": ["population", "économie"], "description": "Statistiques officielles du Kenya, en anglais." },
+    { "nom": "Statistics South Africa", "url": "https://www.statssa.gov.za/", "zone": "Afrique du Sud", "themes": ["population", "emploi", "économie"], "description": "Statistiques officielles d’Afrique du Sud, en anglais." },
+    { "nom": "BCEAO", "url": "https://www.bceao.int/", "zone": "Afrique de l’Ouest", "themes": ["monnaie", "banque", "économie"], "description": "Banque centrale des États de l’Afrique de l’Ouest." },
+    { "nom": "AFRISTAT", "url": "https://www.afristat.org/", "zone": "Afrique", "themes": ["économie", "méthodes"], "description": "Observatoire économique et statistique d’Afrique subsaharienne." },
+    { "nom": "Afrobaromètre", "url": "https://www.afrobarometer.org/", "zone": "Afrique", "themes": ["opinion", "gouvernance", "enquêtes"], "description": "Enquêtes d’opinion comparables entre pays africains." },
+    { "nom": "openAFRICA", "url": "https://open.africa/", "zone": "Afrique", "themes": ["données ouvertes"], "description": "Portail communautaire de jeux de données ouverts." },
+    { "nom": "Africa Information Highway (BAD)", "url": "https://dataportal.opendataforafrica.org/", "zone": "Afrique", "themes": ["économie", "développement"], "description": "Portail de données de la Banque africaine de développement." },
+    { "nom": "Humanitarian Data Exchange", "url": "https://data.humdata.org/", "zone": "Monde", "themes": ["humanitaire", "frontières", "population"], "description": "Données humanitaires et limites administratives, par pays." },
+    { "nom": "Banque mondiale, Afrique subsaharienne", "url": "https://data.worldbank.org/region/sub-saharan-africa", "zone": "Afrique", "themes": ["économie", "santé", "éducation"], "description": "Indicateurs du développement par pays et par année." },
+    { "nom": "FAOSTAT", "url": "https://www.fao.org/faostat/", "zone": "Monde", "themes": ["agriculture", "alimentation"], "description": "Production, prix et échanges agricoles." },
+    { "nom": "Observatoire mondial de la santé (OMS)", "url": "https://www.who.int/data/gho", "zone": "Monde", "themes": ["santé"], "description": "Indicateurs de santé par pays." },
+    { "nom": "UNESCO, Institut de statistique", "url": "https://databrowser.uis.unesco.org/", "zone": "Monde", "themes": ["éducation", "science", "culture"], "description": "Scolarisation, alphabétisation et recherche." },
+    { "nom": "ILOSTAT", "url": "https://ilostat.ilo.org/", "zone": "Monde", "themes": ["emploi"], "description": "Emploi, chômage et salaires, par l’Organisation internationale du travail." },
+    { "nom": "Programme DHS", "url": "https://dhsprogram.com/", "zone": "Monde", "themes": ["santé", "population", "enquêtes"], "description": "Enquêtes démographiques et de santé." },
+    { "nom": "WorldPop", "url": "https://www.worldpop.org/", "zone": "Monde", "themes": ["population", "cartes"], "description": "Population estimée sur une grille fine." }
+  ]
+}

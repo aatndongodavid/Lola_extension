@@ -1,0 +1,9 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Installer le compagnon de Lola</title><link rel="stylesheet" href="panel.css"></head><body>
+<main><h1>Installer le compagnon</h1>
+<p>Une extension ne peut pas lancer Python elle-même. Ce petit programme le fait pour Lola. Il s'installe une seule fois, sur Windows, sans droits d'administrateur.</p>
+<ol><li>Ouvre le dossier de Lola, celui qui contient <strong>manifest</strong>.</li><li>Ouvre le dossier <strong>compagnon</strong>.</li><li>Double-clique sur <strong>installer</strong> (fichier de commandes Windows).</li><li>Reviens ici et clique sur Vérifier.</li></ol>
+<div class="actions"><button class="fort" id="verifier" type="button">Vérifier</button></div><p id="resultat" role="status"></p>
+<details><summary>Lola ne trouve toujours pas le compagnon</summary><p>Ouvre un terminal dans le dossier <strong>compagnon</strong> et lance cette commande, qui contient l'identifiant de ton extension :</p><pre id="commande"></pre></details>
+<h2>Ce que fait le compagnon</h2><p>Il cherche Python et la bibliothèque yt-dlp. S'ils manquent, il les télécharge depuis leurs sites officiels dans un dossier à part. Ensuite, il enregistre la vidéo dans Téléchargements. Pour le retirer, double-clique sur <strong>desinstaller</strong>.</p>
+<p class="meta">Télécharge tes propres vidéos, celles sous licence libre ou celles dont l'auteur t'a donné l'accord. Les conditions de YouTube limitent le téléchargement.</p></main>
+<script type="module" src="compagnon.js"></script></body></html>

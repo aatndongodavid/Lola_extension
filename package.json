@@ -1,0 +1,1 @@
+{ "name": "lola", "version": "0.8.0", "private": true, "type": "module", "license": "MIT", "scripts": { "test": "node --test" } }
